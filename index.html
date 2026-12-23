@@ -4,145 +4,163 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PowerFit Gym</title>
+<title>Auto Website</title>
+
 <style>
-* { margin:0; padding:0; box-sizing:border-box; }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-  font-family: Arial, sans-serif;
-  background:#111;
-  color:white;
+    background: #17151c;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 18px;
 }
-header {
-  background:#080808;
-  padding:20px 8%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
+
+.container {
+    width: 100%;
+    max-width: 520px;
+    background: #0c0c0e;
+    border: 1px solid #c9a83e;
+    border-radius: 28px 28px 0 0;
+    padding: 32px 25px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 0 15px rgba(218,180,58,.12);
 }
-.logo { color:#ff4b2b; font-size:28px; font-weight:bold; }
-nav a {
-  color:white; text-decoration:none;
-  margin-left:20px;
+
+.tag {
+    display: inline-block;
+    background: linear-gradient(90deg,#e6c34b,#cda52e);
+    color: #111;
+    padding: 13px 25px;
+    border-radius: 40px;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
 }
-.hero {
-  min-height:85vh;
-  display:flex;
-  align-items:center;
-  padding:50px 8%;
-  background:linear-gradient(90deg,#000c,#0005),
-  url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600')
-  center/cover;
+
+h1 {
+    color: #f5d45c;
+    font-size: 42px;
+    margin-bottom: 16px;
 }
-.hero h1 { font-size:55px; max-width:650px; }
-.hero span { color:#ff4b2b; }
-.hero p { margin:20px 0; font-size:18px; }
-.btn {
-  display:inline-block;
-  background:#ff4b2b;
-  color:white;
-  padding:14px 25px;
-  text-decoration:none;
-  border-radius:5px;
+
+.subtitle {
+    font-size: 20px;
+    line-height: 1.55;
+    margin-bottom: 30px;
 }
-section { padding:65px 8%; text-align:center; }
-h2 { font-size:35px; margin-bottom:30px; }
-.cards {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:20px;
+
+.info {
+    background: linear-gradient(110deg,#1d1d1c,#30260d);
+    border: 1px solid #78652b;
+    border-radius: 18px;
+    padding: 17px 10px;
+    margin-bottom: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1.4;
 }
-.card {
-  background:#222;
-  padding:30px 20px;
-  border-radius:10px;
+
+.highlight {
+    color: #ffd65d;
 }
-.card h3 { color:#ff4b2b; margin-bottom:15px; }
-.card p { line-height:1.8; }
-.price { font-size:28px; margin:20px; }
-.contact { background:#222; }
-footer { background:#080808; text-align:center; padding:20px; }
-@media(max-width:600px) {
-  header { flex-direction:column; gap:15px; }
-  nav a { margin:8px; }
-  .hero h1 { font-size:38px; }
+
+.support {
+    padding: 18px 10px;
+}
+
+.signup {
+    display: inline-block;
+    background: #20cc68;
+    color: white;
+    padding: 14px 23px;
+    border-radius: 11px;
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.whatsapp {
+    display: block;
+    width: 100%;
+    background: #20d166;
+    color: white;
+    border-radius: 20px;
+    padding: 23px 10px;
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 25px;
+    text-decoration: none;
+    box-shadow: 0 5px 18px rgba(32,209,102,.25);
+}
+
+.whatsapp:hover {
+    background: #19b958;
+}
+
+@media(max-width:400px) {
+    h1 { font-size: 34px; }
+    .subtitle { font-size: 18px; }
+    .info { font-size: 18px; }
 }
 </style>
 </head>
+
 <body>
 
-<header>
-  <div class="logo">POWERFIT</div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#services">Services</a>
-    <a href="#plans">Plans</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
+<div class="container">
 
-<div class="hero" id="home">
-  <div>
-    <h1>BUILD YOUR <span>BODY</span><br>BUILD YOUR FUTURE</h1>
-    <p>Train hard. Stay strong. Achieve your fitness goals.</p>
-    <a href="#plans" class="btn">Join Our Gym</a>
-  </div>
+    <div class="tag">AUTO WEBSITE</div>
+
+    <h1>GET YOUR ID NOW</h1>
+
+    <p class="subtitle">
+        Fast auto website service with easy deposit
+        support. New users can start quickly through
+        WhatsApp.
+    </p>
+
+    <div class="info">
+        Minimum Deposit:
+        <span class="highlight">₹100 Only</span>
+    </div>
+
+    <div class="info">
+        Deposit Bonus:
+        <span class="highlight">10%</span>
+    </div>
+
+    <div class="info support">
+        Auto Website Support:
+        <br>
+        <a class="signup"
+           href="https://wa.me/447763104588?text=I%20want%20Multicric%20ID"
+           target="_blank">
+           Click on Signup
+        </a>
+    </div>
+
+    <div class="info">
+        Quick Help:
+        <span class="highlight">
+            Deposit &amp; Withdrawal Support
+        </span>
+    </div>
+
+    <a class="whatsapp"
+       href="https://wa.me/447763104588?text=I%20want%20Multicric%20ID"
+       target="_blank">
+       📱 WhatsApp Now
+    </a>
+
 </div>
-
-<section id="services">
-  <h2>Our Services</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>Weight Training</h3>
-      <p>Build strength and muscle with professional equipment.</p>
-    </div>
-    <div class="card">
-      <h3>Cardio</h3>
-      <p>Improve stamina and overall fitness.</p>
-    </div>
-    <div class="card">
-      <h3>Personal Training</h3>
-      <p>Get expert guidance from professional trainers.</p>
-    </div>
-  </div>
-</section>
-
-<section id="plans">
-  <h2>Membership Plans</h2>
-  <div class="cards">
-    <div class="card">
-      <h3>Basic</h3>
-      <div class="price">AED 99</div>
-      <p>Gym Access</p>
-      <p>Basic Equipment</p>
-      <br><a href="#contact" class="btn">Join Now</a>
-    </div>
-    <div class="card">
-      <h3>Premium</h3>
-      <div class="price">AED 199</div>
-      <p>Full Gym Access</p>
-      <p>Personal Trainer</p>
-      <br><a href="#contact" class="btn">Join Now</a>
-    </div>
-    <div class="card">
-      <h3>VIP</h3>
-      <div class="price">AED 299</div>
-      <p>All Premium Features</p>
-      <p>Personal Training</p>
-      <br><a href="#contact" class="btn">Join Now</a>
-    </div>
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <h2>Contact Us</h2>
-  <p>Ready to start your fitness journey?</p>
-  <p>Email: info@powerfit.com</p>
-  <p>Phone: +971 50 000 0000</p>
-</section>
-
-<footer>
-  <p>© 2026 PowerFit Gym. All Rights Reserved.</p>
-</footer>
 
 </body>
 </html>
